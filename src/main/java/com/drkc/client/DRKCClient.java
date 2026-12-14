@@ -1,5 +1,7 @@
 package com.drkc.client;
 
+import com.drkc.client.feature.DRKCFeatureRegistry;
+import com.drkc.client.feature.recipes.RecipesFeature;
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -13,6 +15,7 @@ public final class DRKCClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        DRKCFeatureRegistry.register(new RecipesFeature());
         LOGGER.info("DRKC initialized.");
     }
 }
