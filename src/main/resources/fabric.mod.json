@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "drkc",
+  "version": "${version}",
+  "name": "DRKC",
+  "description": "A lightweight, modular Fabric client mod.",
+  "authors": [],
+  "contact": {
+    "sources": "https://github.com/Vempire78/DRKC"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.drkc.client.DRKCClient"
+    ],
+    "modmenu": [
+      "com.drkc.client.DRKCModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": ">=14.0.0"
+  }
+}
