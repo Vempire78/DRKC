@@ -1,0 +1,30 @@
+module.exports = {
+  PROJECT_NAME: 'DRKC Fam',
+  PRODUCT_NAME: 'Discord Activity Studio',
+  PREFIX_DEFAULT: '+',
+  COLORS: {
+    PRIMARY: 0x5865f2,
+    SUCCESS: 0x57f287,
+    WARNING: 0xfee75c,
+    DANGER: 0xed4245,
+    INFO: 0x5865f2,
+  },
+  ACTIVITY_TYPES: {
+    0: 'Playing',
+    1: 'Streaming',
+    2: 'Listening',
+    3: 'Watching',
+    5: 'Competing',
+  },
+  LIMITS: {
+    NAME_MAX: 128,
+    DETAILS_MAX: 128,
+    STATE_MAX: 128,
+    IMAGE_KEY_MAX: 512,
+    IMAGE_TEXT_MAX: 128,
+    BUTTON_LABEL_MAX: 32,
+    BUTTON_URL_MAX: 512,
+    PARTY_ID_MAX: 128,
+    PRESET_NAME_MAX: 64,
+  },
+};

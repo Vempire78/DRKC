@@ -1,0 +1,10 @@
+{
+  "rotation": {
+    "enabled": false,
+    "presetIds": [],
+    "intervalMs": 60000,
+    "currentIndex": 0,
+    "mode": "automatic",
+    "updatedAt": null
+  }
+}

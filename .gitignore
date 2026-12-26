@@ -1,7 +1,6 @@
-.gradle/
-build/
-run/
-out/
-.idea/
-*.iml
-.DS_Store
+node_modules/
+.env
+data/backups/
+*.log
+*.tmp.*
+*.corrupt.*.json
